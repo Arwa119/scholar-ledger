@@ -1,0 +1,4 @@
+scholar_ledger.db
+uploads/
+__pycache__/
+.pytest_cache/

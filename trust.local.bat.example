@@ -1,0 +1,4 @@
+@echo off
+rem Copy this file to trust.local.bat to show a real trust name on your own computer.
+rem trust.local.bat is not uploaded to GitHub.
+set "SL_TRUST_NAME=Your School Trust Name"

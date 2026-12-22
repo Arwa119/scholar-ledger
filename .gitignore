@@ -1,0 +1,12 @@
+node_modules/
+dist/
+__pycache__/
+.pytest_cache/
+*.db
+backend/uploads/*
+!backend/uploads/.gitkeep
+tests/e2e/downloads/
+tests/e2e/last_run.json
+trust.local.bat
+.env
+PITCH_SCRIPT.md
